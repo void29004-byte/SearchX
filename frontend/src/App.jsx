@@ -24,6 +24,7 @@ export default function App() {
     try {
       const response = await fetch(
         `http://127.0.0.1:8000/api/search?q=${encodeURIComponent(searchQuery)}&page=1&count=10`
+        `https://searchx-y4wr.onrender.com/api/search?q=${encodeURIComponent(searchQuery)}&page=1&count=10`
       );
 
       const data = await response.json();
