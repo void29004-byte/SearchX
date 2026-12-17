@@ -183,6 +183,14 @@ export default function App() {
         <p>SearchX © 2026</p>
         <p>Built to make searching smarter.</p>
       </footer>
+      <footer className="team-footer">
+        <p>
+        Founder: <strong>Void</strong>
+        </p>
+        <p>
+          Co-Founder: <strong>Yashesh Sharma</strong>
+        </p>
+      </footer>
     </div>
   );
 }

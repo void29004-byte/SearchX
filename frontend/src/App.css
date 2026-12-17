@@ -180,3 +180,20 @@
 .dark .image-card {
   background: #252525;
 }
+.team-footer {
+  margin-top: 60px;
+  padding: 24px;
+  text-align: center;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+  color: #888;
+  font-size: 14px;
+}
+
+.team-footer p {
+  margin: 6px 0;
+}
+
+.team-footer strong {
+  color: inherit;
+  font-weight: 600;
+}
